@@ -1,3 +1,4 @@
+import { ORCHARD_PARK_GUIDE } from "@/lib/orchard-park-guide";
 import { AURA_FIVE_OAKS_COMPARISON } from "@/lib/aura-five-oaks-comparison";
 import { NAVERA_MAYFIELD_VILLAGE_GUIDE } from "@/lib/navera-mayfield-village-guide";
 import {
@@ -64,6 +65,7 @@ export function parseInline(text: string): InlineSegment[] {
 }
 
 export const POSTS: Post[] = [
+  ORCHARD_PARK_GUIDE,
   NAVERA_MAYFIELD_VILLAGE_GUIDE,
   AURA_FIVE_OAKS_COMPARISON,
   {
